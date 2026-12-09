@@ -75,19 +75,6 @@ Construir un **perfil estadístico de los clientes** a partir de sus datos demog
    ```
 4. Ejecuta todas las celdas: **Entorno de ejecución → Ejecutar todo**.
 
-### Opción B: Entorno local (Jupyter)
-
-```bash
-git clone <URL-de-este-repositorio>
-cd <nombre-del-repositorio>
-pip install pandas numpy seaborn matplotlib jupyter
-jupyter notebook
-```
-
-Abre el archivo `.ipynb` y ejecuta las celdas en orden.
-
----
-
 ## 🔁 Guía breve de reproducción
 
 1. Obtén el notebook y los tres CSV (`plans.csv`, `users_latam.csv`, `usage.csv`).
@@ -131,11 +118,7 @@ Abre el archivo `.ipynb` y ejecuta las celdas en orden.
     └── usage.csv
 ```
 
-Si usas esta estructura, actualiza las rutas de carga en el notebook (por ejemplo, `../data/plans.csv`).
-
----
 
 ## 👤 Autor
 
-**Nombre:** _tu nombre aquí_
-**LinkedIn / GitHub:** _tu enlace aquí_
+**Nombre:** CRISTIAN DAVID INFANTE LOZANO
